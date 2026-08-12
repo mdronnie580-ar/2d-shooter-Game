@@ -196,7 +196,7 @@ int main(){
             30,
             RED
         );
-        // for total Enemies
+        // for total Enemies killed
         DrawText(
             TextFormat("Enemies : %d", EnemyKilled),
             10,
